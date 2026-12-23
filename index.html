@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five-game arcade</title>
+<style>
+:root{--bg:#eef0ff;--ink:#1c1650;--card:#fff;--a:#5b3df5;--b:#ffb000;--c:#e8467c;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#17123a;--ink:#f1efff;--card:#251e57;--a:#8b75ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;background:var(--bg);color:var(--ink);font-family:"Trebuchet MS",system-ui,sans-serif;text-align:center}
+main{max-width:420px;margin:auto}
+h1{margin:4px 0 6px}
+.sub{margin:0 0 18px;opacity:.75}
+.menu{display:grid;gap:10px}
+.menu a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);background:var(--card);font-weight:bold;font-size:1.15rem;border-radius:12px;padding:14px 16px;box-shadow:0 3px 0 var(--a);transition:transform .12s}
+.menu a:hover{transform:translateY(-2px)}
+.menu a:focus-visible{outline:3px solid var(--b)}
+.menu .ico{font-size:1.7rem;line-height:1;width:1.9em;text-align:center}
+.menu .go{margin-left:auto;color:var(--a)}
+</style>
+</head>
+<body>
+<main>
+<h1>Five-game arcade</h1>
+<p class="sub">Pick a game to play.</p>
+<nav class="menu">
+  <a href="snake/index.html"><span class="ico">🐍</span>Snake<span class="go">▶</span></a>
+  <a href="tic-tac-toe/index.html"><span class="ico">❌</span>Tic-tac-toe<span class="go">▶</span></a>
+  <a href="memory-match/index.html"><span class="ico">🃏</span>Memory match<span class="go">▶</span></a>
+  <a href="whack-a-mole/index.html"><span class="ico">🐹</span>Whack-a-mole<span class="go">▶</span></a>
+  <a href="breakout/index.html"><span class="ico">🧱</span>Breakout<span class="go">▶</span></a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+:root{--bg:#eef0ff;--ink:#1c1650;--card:#fff;--a:#5b3df5;--b:#ffb000;--c:#e8467c;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#17123a;--ink:#f1efff;--card:#251e57;--a:#8b75ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;background:var(--bg);color:var(--ink);font-family:"Trebuchet MS",system-ui,sans-serif;text-align:center}
+main{max-width:420px;margin:auto}
+h1{margin:4px 0 14px}
+.top{text-align:left;margin:0 0 6px}
+.top a{color:var(--a);font-weight:bold;text-decoration:none}
+.top a:hover{text-decoration:underline}
+button{font:inherit;font-weight:bold;border:0;border-radius:10px;padding:10px 12px;background:var(--card);color:var(--ink);cursor:pointer;box-shadow:0 3px 0 var(--a)}
+button:focus-visible{outline:3px solid var(--b)}
+button.on{background:var(--b);color:#1c1650}
+#info{font-size:1.15rem;font-weight:bold;margin:16px 0 10px;min-height:1.4em}
+.grid{display:grid;gap:8px;margin-bottom:12px}
+.grid button{aspect-ratio:1;font-size:2rem;padding:0}
